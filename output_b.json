@@ -1,0 +1,46 @@
+{
+  "findings": [],
+  "summary": {
+    "accounts_checked": 40,
+    "anomalies_found": 0,
+    "accounts_clean": 40,
+    "model_status": "success",
+    "data_left_server": "No",
+    "benford_report": {
+      "digit_counts": {
+        "1": 11,
+        "2": 13,
+        "3": 12,
+        "4": 4
+      },
+      "total_amounts": 40,
+      "expected_benford": {
+        "1": 0.301,
+        "2": 0.1761,
+        "3": 0.1249,
+        "4": 0.0969,
+        "5": 0.0792,
+        "6": 0.0669,
+        "7": 0.058,
+        "8": 0.0512,
+        "9": 0.0458
+      },
+      "observed": {
+        "1": 0.275,
+        "2": 0.325,
+        "3": 0.3,
+        "4": 0.1,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0
+      },
+      "most_deviant_digits": [
+        3,
+        2,
+        5
+      ]
+    }
+  }
+}
